@@ -1,0 +1,29 @@
+{
+  "dataset_sha256": {
+    "test.jsonl": "4c9ab1454842686cdc013c3983ac0749e7744a1f8ca26f568b51542847914927",
+    "train_mr.jsonl": "9ac549e04ef99e595538a7f020e7fa56b71a466b0df8a3c25d9fa76527fc147f",
+    "train_sr.jsonl": "faca357d7470ac46f5c813700a80d7ead0154c61d7d7a403d38e375e801623d0",
+    "validation.jsonl": "7106bb34efeea2f2cd235956937864482b677e3413e3d0daeb64469ec3c76829"
+  },
+  "record_counts": {
+    "train_sr": 160,
+    "train_mr": 480,
+    "validation": 25,
+    "test": 100,
+    "excluded": 21,
+    "reserve": 5
+  },
+  "upload_group_counts": {
+    "train": 41,
+    "validation": 10,
+    "test": 27
+  },
+  "checks": {
+    "one_reference_per_sr_source": true,
+    "three_references_per_mr_source": true,
+    "sr_pairs_subset_of_mr": true,
+    "exact_prompt_overlap_across_splits": false,
+    "hashes_match_archived_manifest": true
+  },
+  "limitations": "Upload groups are not verified unique learner/essay IDs. Complete original-image and reference approval records are unavailable."
+}
